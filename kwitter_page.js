@@ -1,11 +1,11 @@
 const firebaseConfig = {
-  apiKey: "AIzaSyBHRSUyUYGdDAFRBoUHU_QKidUqeOeqeMc",
-  authDomain: "kwitter-66b73.firebaseapp.com",
-  databaseURL: "https://kwitter-66b73-default-rtdb.firebaseio.com",
-  projectId: "kwitter-66b73",
-  storageBucket: "kwitter-66b73.firebasestorage.app",
-  messagingSenderId: "1048817812773",
-  appId: "1:1048817812773:web:ec5d433ab35e03e8b246cc"
+  apiKey: "AIzaSyCAJqX6pdLKRt4WvsxYPAdJ8JdgqRXzJ74",
+  authDomain: "ordenarcomidadb2.firebaseapp.com",
+  databaseURL: "https://ordenarcomidadb2-default-rtdb.firebaseio.com",
+  projectId: "ordenarcomidadb2",
+  storageBucket: "ordenarcomidadb2.firebasestorage.app",
+  messagingSenderId: "424110272862",
+  appId: "1:424110272862:web:1bfcbc6dfd4372708fdfcf"
 };
 
   firebase.initializeApp(firebaseConfig);
